@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "craft-dev",
+  "version": "4.0.0",
+  "author": {"name": "qCazy"},
+  "description": "Профессиональная разработка плагинов, модов и прокси для Minecraft с обязательным согласованием плана перед реализацией.",
+  "keywords": ["minecraft", "java", "paper", "folia", "fabric", "neoforge", "velocity"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CraftDev",
+        "developerName": "qCazy",
+        "shortDescription": "Разработка плагинов, модов и прокси для Minecraft",
+        "longDescription": "CraftDev изучает проект, определяет платформу и версии API, предлагает план и ждёт явного одобрения перед реализацией. Помогает с архитектурой, ревью, исправлениями, оптимизацией, тестированием и выпуском релизов.",
+        "category": "Developer Tools",
+        "brandColor": "#00B89A",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png",
+        "defaultPrompt": [
+          "Составь план разработки плагина домов для Paper и дождись моего одобрения.",
+          "Проведи ревью мода Fabric без изменения файлов.",
+          "Объясни, как проверить неблокирующую обработку событий в Velocity."
+        ]
+      }
+    }
+  }
+}

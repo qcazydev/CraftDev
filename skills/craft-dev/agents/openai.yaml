@@ -1,0 +1,4 @@
+interface:
+  display_name: CraftDev
+  short_description: 'Minecraft: план, чистый код, тестирование'
+  default_prompt: 'Используй $craft-dev: сначала покажи план и дождись моего одобрения.'
