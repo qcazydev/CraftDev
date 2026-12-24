@@ -3,7 +3,7 @@
   <h1>CraftDev</h1>
   <p><strong>Professional Edition &nbsp;·&nbsp; 5.0.0 &nbsp;·&nbsp; qCazy</strong></p>
   <p>Разработка плагинов, модов и прокси для Minecraft в ChatGPT и Codex</p>
-  <p><a href="downloads/5.0.0/craft-dev-skill-5.0.0.zip"><strong>Скачать скилл</strong></a> &nbsp; · &nbsp; <a href="downloads/5.0.0/CraftDev-5.0.0.zip"><strong>Скачать плагин</strong></a> &nbsp; · &nbsp; <a href="INSTALL.md">Установка</a> &nbsp; · &nbsp; <a href="CHANGELOG.md">Что нового</a></p>
+  <p><a href="downloads/5.0.0/craft-dev-skill-5.0.0.zip"><strong>Скачать скилл</strong></a> &nbsp; · &nbsp; <a href="INSTALL.md">Установка</a> &nbsp; · &nbsp; <a href="CHANGELOG.md">Что нового</a></p>
 </div>
 
 ---
@@ -21,9 +21,8 @@ CraftDev помогает изучить проект, выбрать подхо
 | --- | --- | --- |
 | ChatGPT с доступом к Skills | [Скилл 5.0.0](downloads/5.0.0/craft-dev-skill-5.0.0.zip) → Plugins → Skills → Add | Выбери CraftDev через `@` |
 | Codex CLI или IDE | [Скилл 5.0.0](downloads/5.0.0/craft-dev-skill-5.0.0.zip) → распакуй папку `craft-dev` в `~/.agents/skills/` | `$craft-dev` |
-| Клиент с импортом плагинов | [Плагин 5.0.0](downloads/5.0.0/CraftDev-5.0.0.zip) → импорт ZIP | Выбери CraftDev в списке плагинов |
 
-На странице ZIP в GitHub нажми **Download raw file**. Выбери один способ установки для каждого клиента. Архив плагина уже содержит скилл и иконку. Доступность импорта зависит от клиента и рабочего пространства.
+На странице ZIP в GitHub нажми **Download raw file**. Выбери один способ установки для каждого клиента. Доступность импорта зависит от клиента и рабочего пространства.
 
 ## Как поставить задачу
 
@@ -60,7 +59,7 @@ CraftDev помогает изучить проект, выбрать подхо
 
 | Версия | Справочники | Загрузки | Проверка |
 | --- | ---: | --- | --- |
-| **5.0.0** · Professional Edition | 36 | [Скилл](downloads/5.0.0/craft-dev-skill-5.0.0.zip) · [Плагин](downloads/5.0.0/CraftDev-5.0.0.zip) | [SHA-256](downloads/5.0.0/SHA256SUMS.txt) |
-| **4.0.0** · Minecraft Development Edition | 29 | [Скилл](downloads/4.0.0/craft-dev-skill-4.0.0.zip) · [Плагин](downloads/4.0.0/CraftDev-4.0.0.zip) | [SHA-256](downloads/4.0.0/SHA256SUMS.txt) |
+| **5.0.0** · Professional Edition | 36 | [Скилл](downloads/5.0.0/craft-dev-skill-5.0.0.zip) | [SHA-256](downloads/5.0.0/SHA256SUMS.txt) |
+| **4.0.0** · Minecraft Development Edition | 29 | [Скилл](downloads/4.0.0/craft-dev-skill-4.0.0.zip) | [SHA-256](downloads/4.0.0/SHA256SUMS.txt) |
 
-Исходные файлы каждого выпуска доступны по тегам `v5.0.0` и `v4.0.0`. Для установки выбирай готовые архивы из таблицы. В ZIP всей ветки также входят документация и предыдущие выпуски.
+Для установки выбирай готовые архивы из таблицы. В ZIP всей ветки также входят документация и предыдущие выпуски.
