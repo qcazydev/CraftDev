@@ -1,17 +1,27 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "craft-dev",
-  "version": "4.0.0",
-  "author": {"name": "qCazy"},
+  "version": "5.0.0",
+  "author": {
+    "name": "qCazy"
+  },
   "description": "Профессиональная разработка плагинов, модов и прокси для Minecraft с обязательным согласованием плана перед реализацией.",
-  "keywords": ["minecraft", "java", "paper", "folia", "fabric", "neoforge", "velocity"],
+  "keywords": [
+    "minecraft",
+    "java",
+    "paper",
+    "folia",
+    "fabric",
+    "neoforge",
+    "velocity"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "CraftDev",
         "developerName": "qCazy",
         "shortDescription": "Разработка плагинов, модов и прокси для Minecraft",
-        "longDescription": "CraftDev изучает проект, определяет платформу и версии API, предлагает план и ждёт явного одобрения перед реализацией. Помогает с архитектурой, ревью, исправлениями, оптимизацией, тестированием и выпуском релизов.",
+        "longDescription": "CraftDev изучает проект, определяет платформу и версии API, предлагает план и ждёт явного одобрения перед реализацией. Помогает с архитектурой, ревью, исправлениями, оптимизацией, тестированием и выпуском релизов. В Professional Edition доступны пять профилей работы, проверка игровых сценариев и отчёт о готовности по каждой целевой версии.",
         "category": "Developer Tools",
         "brandColor": "#00B89A",
         "composerIcon": "./assets/icon.png",
